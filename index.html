@@ -9,6 +9,21 @@
 html,body{max-width:100%;overflow-x:hidden}main{box-sizing:border-box}.watch main{width:100%;max-width:100%;padding:5px 5px 55px;margin:0 auto}.watch #topicIndex{position:static;width:auto;max-height:none;padding:0;border:0}.watch .honey{max-width:100%;gap:5px}.watch .bubble{width:clamp(52px,25vw,82px);height:clamp(52px,25vw,82px)}.watch .topic summary{padding:9px 5px}.watch .body{padding:5px}.watch .searchbox{padding:5px}.watch .unithead{padding-left:5px}.watch .chemGraph{margin:8px -2px;padding:3px}.watch .indexRow a{padding:10px 4px}.watch .indexGroup>summary{padding:10px 6px}.watch .tools{gap:4px}.watch .tools button{padding:8px 7px}.watch .graphZoom{min-height:38px}.watch .floating{bottom:3px;right:3px}.watch h1{font-size:1.15rem}.watch .appLogo{width:38px;height:38px}.watch .sub{font-size:.82rem}.watch .indexFav{min-width:30px}.watch .formula{padding:5px}.watch .chemGraph figcaption{font-size:.85rem}.watch .indexRow small{font-size:.72rem}
 @media(max-width:420px){main{width:100%;max-width:none;padding:5px 5px 55px;margin:0}.honey{max-width:none;gap:6px;margin:10px auto}.bubble{width:clamp(54px,25vw,83px);height:clamp(54px,25vw,83px)}.bubble b{font-size:.64rem}.bubble span{font-size:1.18rem}.bubble small{display:none}.body{padding:6px}.topic summary{padding:9px 6px}.unithead{padding-left:6px}.searchbox{padding:5px}.indexRow a{padding:10px 4px}.indexGroup>summary{padding:10px 6px}.chemGraph{padding:3px;margin:8px -1px}.floating{bottom:3px;right:3px}.searchGo{min-height:40px}body{font-size:15px;line-height:1.5}.appLogo{width:42px;height:42px}h1{margin:5px 0}.tools button{font-size:.78rem}}
 @media(max-width:240px){body{font-size:14px}.bubble{width:51px;height:51px}.honey{gap:4px}.bubble b{font-size:.56rem}.indexRow a{font-size:.84rem}.indexFav{min-width:28px;padding:4px}.formula{padding:5px}.searchbox input{font-size:14px}}
+
+/* Legibilidad Qubo H20: un punto más, sin ampliar los márgenes */
+.watch main{font-size:16px}
+.watch.large main{font-size:18px}
+.watch .topic summary,.watch .indexRow a,.watch .resultItem span{font-size:.98rem}
+.watch .deep h4,.watch .chemGraph h4,.watch .chemGraph figcaption{font-size:.96rem}
+.watch .formula{font-size:1em}
+.watch .indexGroup>summary{font-size:1rem}
+.watch .sub,.watch .searchbox label{font-size:.91rem}
+.watch .bubble b{font-size:.65rem}
+.watch .tools button,.watch .indexControls button{font-size:.82rem}
+.watch .searchbox input{font-size:16px}
+.watch.large .topic summary,.watch.large .indexRow a,.watch.large .resultItem span,.watch.large .chemGraph figcaption{font-size:1.08rem}
+@media(max-width:420px){body{font-size:16px}.topic summary,.indexRow a,.resultItem span{font-size:.98rem}.chemGraph figcaption{font-size:.96rem}}
+@media(max-width:240px){.watch main{font-size:15px}.watch.large main{font-size:17px}.watch .bubble b{font-size:.61rem}}
 </style></head><body><main id="inicio"><header><img src="icon.svg" alt="" width="62" height="62" class="appLogo"><div class="eyebrow">UNAJ · GUÍA DE ESTUDIO</div><h1>Química General</h1><p class="sub">Unidades 6–10 · Teoría, fórmulas y repaso</p></header>
 <form id="searchForm" role="search" class="searchbox"><label for="search">🔎 Buscar en toda la teoría</label><div class="searchrow"><input class="search" id="search" type="search" placeholder="Ej. equilibrio térmico" autocomplete="off" aria-label="Buscar palabras, definiciones o fórmulas"><button id="clearSearch" type="button" aria-label="Borrar búsqueda" hidden>×</button></div><button class="searchGo" type="submit">Buscar</button></form>
 <section id="searchResults" aria-label="Resultados de búsqueda" hidden><p id="resultCount" role="status"></p><div id="resultList"></div></section>
