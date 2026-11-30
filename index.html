@@ -28,6 +28,18 @@ html,body{max-width:100%;overflow-x:hidden}main{box-sizing:border-box}.watch mai
 /* Ajuste fino del ancho para Qubo H20 */
 .watch main{width:calc(100% - 4px);max-width:calc(100% - 4px);margin-left:auto;margin-right:auto}
 @media(max-width:420px){main{width:calc(100% - 4px);max-width:calc(100% - 4px);margin-left:auto;margin-right:auto}}
+
+/* Segundo ajuste fino de tipografía: +1 px, mismo ancho */
+.watch main{font-size:17px}
+.watch.large main{font-size:19px}
+.watch .topic summary,.watch .indexRow a,.watch .resultItem span{font-size:1.04rem}
+.watch .deep h4,.watch .chemGraph h4,.watch .chemGraph figcaption{font-size:1.02rem}
+.watch .indexGroup>summary{font-size:1.06rem}
+.watch .sub,.watch .searchbox label{font-size:.97rem}
+.watch .searchbox input{font-size:17px}
+.watch.large .topic summary,.watch.large .indexRow a,.watch.large .resultItem span,.watch.large .chemGraph figcaption{font-size:1.14rem}
+@media(max-width:420px){body{font-size:17px}.topic summary,.indexRow a,.resultItem span{font-size:1.04rem}.chemGraph figcaption{font-size:1.02rem}}
+@media(max-width:240px){.watch main{font-size:16px}.watch.large main{font-size:18px}}
 </style></head><body><main id="inicio"><header><img src="icon.svg" alt="" width="62" height="62" class="appLogo"><div class="eyebrow">UNAJ · GUÍA DE ESTUDIO</div><h1>Química General</h1><p class="sub">Unidades 6–10 · Teoría, fórmulas y repaso</p></header>
 <form id="searchForm" role="search" class="searchbox"><label for="search">🔎 Buscar en toda la teoría</label><div class="searchrow"><input class="search" id="search" type="search" placeholder="Ej. equilibrio térmico" autocomplete="off" aria-label="Buscar palabras, definiciones o fórmulas"><button id="clearSearch" type="button" aria-label="Borrar búsqueda" hidden>×</button></div><button class="searchGo" type="submit">Buscar</button></form>
 <section id="searchResults" aria-label="Resultados de búsqueda" hidden><p id="resultCount" role="status"></p><div id="resultList"></div></section>
